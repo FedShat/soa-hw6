@@ -1,0 +1,16 @@
+{
+  "apiVersion": 1,
+  "providers": [
+    {
+      "name": "warehouse",
+      "orgId": 1,
+      "folder": "Warehouse",
+      "type": "file",
+      "allowUiUpdates": false,
+      "updateIntervalSeconds": 15,
+      "options": {
+        "path": "/var/lib/grafana/dashboards"
+      }
+    }
+  ]
+}
